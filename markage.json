@@ -1,7 +1,7 @@
 {
-    "build":  "2026.1223.1246",
-    "size":  5318656,
-    "sha256":  "2867825062c6d0bfb720399f713f2f010beaad70f3e69a21be992b2623b39764",
+    "build":  "2026.1223.1639",
+    "size":  12806656,
+    "sha256":  "8cedd3cf68ca82811dfdd4307e476999b519517953ee221ebaef00b9dfde4c88",
     "server":  "psychic-concerts.tun.ply.gg",
     "season":  {
                    "name":  "시즌",
