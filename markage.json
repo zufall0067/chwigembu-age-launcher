@@ -1,0 +1,20 @@
+{
+  "build": "",
+  "size": 0,
+  "sha256": "",
+  "server": "psychic-concerts.tun.ply.gg",
+  "season": {
+    "name": "시즌",
+    "start": "",
+    "weeks": 4,
+    "war_week": 2,
+    "end": "sun 23:00",
+    "war": "sat 21:00",
+    "final": "sat 21:00",
+    "war_from": "21:00",
+    "war_to": "23:00",
+    "tournament": "sat 20:00",
+    "capture": "sat 20:40",
+    "auction": "22:00"
+  }
+}
